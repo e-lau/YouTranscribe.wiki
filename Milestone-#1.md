@@ -8,7 +8,7 @@ YouTranscribe will allow crowdsourcing of transcriptions of YouTube videos. A us
 + Team Member B: Peter Tran
 + Team Member C: Kelly Leung
 
-# Low­Fidelity Prototype
+# Low­-Fidelity Prototype
 
 # REST API
 + Stripe:   For payments
