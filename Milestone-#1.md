@@ -15,6 +15,9 @@ Landing Page:
 Transcribing Page:
 ![mockup_1](https://github.com/e-lau/YouTranscribe/blob/master/img/mockup1.jpg)
 
+App Flow Diagram:
+![app_flow](https://github.com/e-lau/YouTranscribe/blob/master/img/AppFlow.png)
+
 # REST API
 + [Stripe API](https://stripe.com/docs/api):   For payments
 + [YouTube API](https://developers.google.com/youtube/):  For embedding youtube video and description
