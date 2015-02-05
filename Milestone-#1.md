@@ -16,7 +16,7 @@ Transcribing Page:
 ![mockup_1](https://github.com/e-lau/YouTranscribe/blob/master/img/mockup1.jpg)
 
 # REST API
-+ Stripe:   For payments
-+ Youtube:  For embedding youtube video and description
-+ Internal: For storing transcriptions and user accounts
-+ Parse:    Storing user data
++ [Stripe API](https://stripe.com/docs/api):   For payments
++ [YouTube API](https://developers.google.com/youtube/):  For embedding youtube video and description
++ Internal API: For storing transcriptions and user accounts
++ [Parse API](https://www.parse.com/docs/rest):    Storing user data
