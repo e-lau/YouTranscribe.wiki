@@ -15,3 +15,10 @@ YouTranscribe will allow crowdsourcing of transcriptions of YouTube videos. A us
 + Youtube:  For embedding youtube video and description
 + Internal: For storing transcriptions and user accounts
 + Parse:    Storing user data
+
+# Mock Ups
+Landing Page:
+![mockup_2](https://github.com/e-lau/YouTranscribe/blob/master/img/mockup2.jpg)
+
+Transcribing Page:
+![mockup_1](https://github.com/e-lau/YouTranscribe/blob/master/img/mockup1.jpg)
