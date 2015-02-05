@@ -20,3 +20,4 @@ Transcribing Page:
 + [YouTube API](https://developers.google.com/youtube/):  For embedding youtube video and description
 + Internal API: For storing transcriptions and user accounts
 + [Parse API](https://www.parse.com/docs/rest):    Storing user data
++ Hosting project on [Amazon EC2](http://aws.amazon.com/ec2/) with code on Github
