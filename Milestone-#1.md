@@ -11,7 +11,7 @@ YouTranscribe will allow crowdsourcing of transcriptions of YouTube videos. A us
 # Low­-Fidelity Prototype
 Landing Page:
 ![mockup_2](https://github.com/e-lau/YouTranscribe/blob/master/img/mockup2.jpg)
-
+![landing_page2](https://github.com/e-lau/YouTranscribe/blob/master/img/mockup3.jpg)
 Transcribing Page:
 ![mockup_1](https://github.com/e-lau/YouTranscribe/blob/master/img/mockup1.jpg)
 
