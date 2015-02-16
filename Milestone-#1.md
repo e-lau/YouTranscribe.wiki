@@ -10,13 +10,13 @@ YouTranscribe will allow crowdsourcing of transcriptions of YouTube videos. A us
 
 # Low­-Fidelity Prototype
 Landing Page:
-![mockup_2](https://github.com/e-lau/YouTranscribe/blob/master/img/mockup2.jpg)
+![mockup_2](https://github.com/e-lau/YouTranscribe/blob/master/milestone-stuff/mockup2.jpg)
 
 Transcribing Page:
-![mockup_1](https://github.com/e-lau/YouTranscribe/blob/master/img/mockup1.jpg)
+![mockup_1](https://github.com/e-lau/YouTranscribe/blob/master/milestone-stuff/mockup1.jpg)
 
 App Flow Diagram:
-![app_flow](https://github.com/e-lau/YouTranscribe/blob/master/img/AppFlow.png)
+![app_flow](https://github.com/e-lau/YouTranscribe/blob/master/milestone-stuff/AppFlow.png)
 
 # REST API
 + [Stripe API](https://stripe.com/docs/api):   For payments
