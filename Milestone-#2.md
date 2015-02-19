@@ -1,4 +1,4 @@
-### Links
+# Links
 * [Deployed Vertical Prototype](http://ec2-52-10-67-85.us-west-2.compute.amazonaws.com/)
 * [GitHub Repository](https://github.com/e-lau/YouTranscribe)
 
@@ -26,3 +26,10 @@
 **Other Cloud Services used, and why.**
 * Google Identity Provider - YouTube is owned by Google, so it would make sense for our users to have a Google account since they would be transcribing or requesting transcriptions for YouTube videos.
 * dploy.io - Allows quick and easy deployments and can be easily connected to GitHub.
+
+##UML
+Use Case Diagram:
+![Use Case Diagram](https://github.com/e-lau/YouTranscribe/blob/master/uml/uml/UseCaseDiagram.png)
+
+Class Diagram:
+![Class Diagram](https://github.com/e-lau/YouTranscribe/blob/master/uml/uml/ClassDiagram.png)
