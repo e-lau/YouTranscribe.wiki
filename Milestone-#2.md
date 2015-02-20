@@ -1,5 +1,5 @@
 # Links
-* [Deployed Vertical Prototype](http://ec2-52-10-67-85.us-west-2.compute.amazonaws.com/)
+* [Deployed Vertical Prototype](http://ec2-52-10-67-85.us-west-2.compute.amazonaws.com/staging)
 * [GitHub Repository](https://github.com/e-lau/YouTranscribe)
 
 # Technical Overview
