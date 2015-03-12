@@ -3,28 +3,28 @@ Daniel - login persistance
 
 index.html
 - Make sure user has a card that can be charge request amount before requesting (parse)
-Nate //- Youtube title (youtube)
-Peter - Grab all requests (parse)
+- Youtube title (youtube) [Nate] DONE
+- Grab all requests (parse) [Peter]
 
 
 request popup
-Nate - make sure youtube video exists (youtube)
+- make sure youtube video exists (youtube) [Nate]
 
 
 transcribe.html
-Peter - Submit transcripts to parse (parse)
-Nate - cancel button
-Nate - display reward amount (parse)
-Elaine - success page, send a notification to requester
+- Submit transcripts to parse (parse) [Peter]
+- cancel button [Nate]
+- display reward amount (parse) [Nate]
+- success page, send a notification to requester [Elaine]
 
 finished_transcript.html
-Elaine - display finished transcript
-Nate - approve transcript & transfer money
+- display finished transcript [Elaine]
+- approve transcript & transfer money [Nate]
 
 creditcards.html
-Daniel - add cashout card (parse & stripe)
-Daniel - save form to stripe (stripe)
-Daniel - send stripe token to parse (parse)
+- add cashout card (parse & stripe) [Daniel]
+- save form to stripe (stripe) [Daniel]
+- send stripe token to parse (parse) [Daniel]
 
 history.html
-Kelly - display transcribe and request history (parse)
+- display transcribe and request history (parse) [Kelly]
